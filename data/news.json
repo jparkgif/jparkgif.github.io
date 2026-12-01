@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "“밤 10시 집합은 빙산의 일각”…직원들 폭로 쏟아진 ‘회장님’",
-      "url": "https://n.news.naver.com/mnews/article/018/0006417337"
+      "title": "현대코퍼레이션그룹, 정두선 부사장 사장 승진…신사업 총괄",
+      "url": "https://n.news.naver.com/mnews/article/277/0005849944"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012303566"
+      "title": "코스피 5284.58 마감…4거래일 연속 상승",
+      "url": "https://n.news.naver.com/mnews/article/008/0005449059"
     },
     {
-      "title": "한일 경제계 \"입국심사 간소화·청년 채용 확대\" 양국 국회에 첫 공동건의",
-      "url": "https://n.news.naver.com/mnews/article/014/0005611558"
+      "title": "고령층, 사회적·신체적 삶의 질 후퇴...6.5년 아픈 채 살아",
+      "url": "https://n.news.naver.com/mnews/article/052/0002440572"
     },
     {
-      "title": "거래소, 상폐 요건 완화…시총 미달해도 이익 충족 시 관리종목 면제",
-      "url": "https://n.news.naver.com/mnews/article/119/0003160643"
+      "title": "3분기 D램 매출 24.5% 증가…삼성 1위 수성·SK 43% 성장",
+      "url": "https://n.news.naver.com/mnews/article/031/0001080109"
     },
     {
-      "title": "금융권,10조원대 증안펀드 자금 납입 결정…20조원까지 키우나",
-      "url": "https://n.news.naver.com/mnews/article/277/0005849277"
+      "title": "현대차, 11월 33만1494대 판매…전년比 5.9% ↓",
+      "url": "https://n.news.naver.com/mnews/article/008/0005449079"
     },
     {
-      "title": "한국거래소 상장공시시스템서 138명 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274393"
+      "title": "Sh수협은행 출범 10주년…\"종합금융그룹으로 전환\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014356760"
     },
     {
-      "title": "농식품부, CPTPP 농업계 의견수렴…두 달간 온라인 설문",
-      "url": "https://n.news.naver.com/mnews/article/030/0003491252"
+      "title": "기아, 11월 글로벌 판매 6% 증가…9개월 연속 성장세",
+      "url": "https://n.news.naver.com/mnews/article/018/0006418361"
     },
     {
-      "title": "유튜브 쇼핑에서 G마켓 제품산다…첫 오픈마켓 제휴",
-      "url": "https://n.news.naver.com/mnews/article/011/0004687544"
+      "title": "한경협 “코인거래소 대주주 지분제한, 신중 검토해야”",
+      "url": "https://n.news.naver.com/mnews/article/018/0006418176"
     },
     {
-      "title": "정년 1968년생부터 단계별 연장…여당 주도로 입법화 수순",
-      "url": "https://n.news.naver.com/mnews/article/082/0001409501"
+      "title": "기업 10곳 중 8곳 “내년 수출 더 는다”…수익성은 ‘글쎄’",
+      "url": "https://n.news.naver.com/mnews/article/032/0003486113"
     },
     {
-      "title": "롯데건설, 1.1조원 자금조달…내년 준공 예정 현장에 투입",
-      "url": "https://n.news.naver.com/mnews/article/422/0000931183"
+      "title": "박종복 신임 은행연합회장, ‘신뢰·미래·혁신‘ 강조...은행권 체질 개선 주문",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208478"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5078.45,
-      "change": 162.77,
-      "change_pct": 3.31
+      "value": 5284.58,
+      "change": 63.41,
+      "change_pct": 1.21
     },
     "kosdaq": {
-      "value": 730.01,
-      "change": 21.02,
-      "change_pct": 2.96
+      "value": 731.72,
+      "change": -4.83,
+      "change_pct": -0.66
     },
     "nasdaq": {
-      "value": 24129.5,
-      "change": 543.7,
-      "change_pct": 2.31
+      "value": 24479.21,
+      "change": 349.71,
+      "change_pct": 1.45
     },
     "usdkrw": {
-      "value": 1335.2,
-      "change": -8.33,
-      "change_pct": -0.62
+      "value": 1325.6,
+      "change": -5.87,
+      "change_pct": -0.44
     }
   },
   "gold": {
-    "price_usd": 3694.0,
-    "price_krw": 4932228,
-    "change": 54.4,
-    "change_pct": 1.49
+    "price_usd": 3683.1,
+    "price_krw": 4882317,
+    "change": 17.3,
+    "change_pct": 0.47
   },
-  "updated": "2026-11-30 11:32",
+  "updated": "2026-12-01 18:46",
   "error": null
 }
