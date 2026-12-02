@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "현대코퍼레이션그룹, 정두선 부사장 사장 승진…신사업 총괄",
-      "url": "https://n.news.naver.com/mnews/article/277/0005849944"
+      "title": "정부, 미래차 경쟁력 강화 총력 \"업계 생태계 강화 초점\"",
+      "url": "https://n.news.naver.com/mnews/article/082/0001409964"
     },
     {
-      "title": "코스피 5284.58 마감…4거래일 연속 상승",
-      "url": "https://n.news.naver.com/mnews/article/008/0005449059"
+      "title": "잠실 1주택자 종부세 계산서에 '1524만원?'…금액에 '깜짝'",
+      "url": "https://n.news.naver.com/mnews/article/018/0006418847"
     },
     {
-      "title": "고령층, 사회적·신체적 삶의 질 후퇴...6.5년 아픈 채 살아",
-      "url": "https://n.news.naver.com/mnews/article/052/0002440572"
+      "title": "올해의 VC 투자사에 인터베스트·위벤처스·패스파인더에이치 선정",
+      "url": "https://n.news.naver.com/mnews/article/009/0005772456"
     },
     {
-      "title": "3분기 D램 매출 24.5% 증가…삼성 1위 수성·SK 43% 성장",
-      "url": "https://n.news.naver.com/mnews/article/031/0001080109"
+      "title": "차기 하나은행장에 강성묵·하나카드 대표에 오정택...7개 관계사는 연임(종합)",
+      "url": "https://n.news.naver.com/mnews/article/014/0005613439"
     },
     {
-      "title": "현대차, 11월 33만1494대 판매…전년比 5.9% ↓",
-      "url": "https://n.news.naver.com/mnews/article/008/0005449079"
+      "title": "합동대응단, 미공개 M&A 정보 이용 ‘200억대’ 부당이득…상장사·PEF 임원 적발",
+      "url": "https://n.news.naver.com/mnews/article/018/0006418837"
     },
     {
-      "title": "Sh수협은행 출범 10주년…\"종합금융그룹으로 전환\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014356760"
+      "title": "“점심값만 월 30만원”…물가 안정 발목 잡는 서비스 물가",
+      "url": "https://n.news.naver.com/mnews/article/025/0003569714"
     },
     {
-      "title": "기아, 11월 글로벌 판매 6% 증가…9개월 연속 성장세",
-      "url": "https://n.news.naver.com/mnews/article/018/0006418361"
+      "title": "\"신고가 띄운 뒤 계약 해제\"…국토부, 미등기 아파트 1581건 전수조사",
+      "url": "https://n.news.naver.com/mnews/article/277/0005850797"
     },
     {
-      "title": "한경협 “코인거래소 대주주 지분제한, 신중 검토해야”",
-      "url": "https://n.news.naver.com/mnews/article/018/0006418176"
+      "title": "“영화 미리 다운받을 필요 없겠네”… 진에어, LCC 최초 스타링크 도입",
+      "url": "https://n.news.naver.com/mnews/article/023/0004012966"
     },
     {
-      "title": "기업 10곳 중 8곳 “내년 수출 더 는다”…수익성은 ‘글쎄’",
-      "url": "https://n.news.naver.com/mnews/article/032/0003486113"
+      "title": "이노비즈협회, “2050년까지 5만개사 육성 목표”",
+      "url": "https://n.news.naver.com/mnews/article/009/0005772215"
     },
     {
-      "title": "박종복 신임 은행연합회장, ‘신뢰·미래·혁신‘ 강조...은행권 체질 개선 주문",
-      "url": "https://n.news.naver.com/mnews/article/366/0001208478"
+      "title": "탄소 없애면 돈 번다…제거 실적도 배출권으로 인정",
+      "url": "https://n.news.naver.com/mnews/article/119/0003162110"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5284.58,
-      "change": 63.41,
-      "change_pct": 1.21
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 731.72,
-      "change": -4.83,
-      "change_pct": -0.66
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24479.21,
-      "change": 349.71,
-      "change_pct": 1.45
+      "value": 24617.81,
+      "change": -182.24,
+      "change_pct": -0.73
     },
     "usdkrw": {
-      "value": 1325.6,
-      "change": -5.87,
-      "change_pct": -0.44
+      "value": 1325.66,
+      "change": 1.68,
+      "change_pct": 0.13
     }
   },
   "gold": {
-    "price_usd": 3683.1,
-    "price_krw": 4882317,
-    "change": 17.3,
-    "change_pct": 0.47
+    "price_usd": 3670.5,
+    "price_krw": 4865835,
+    "change": 42.8,
+    "change_pct": 1.18
   },
-  "updated": "2026-12-01 18:46",
+  "updated": "2026-12-03 01:37",
   "error": null
 }
