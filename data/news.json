@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "정부, 제조현장 AI 전문인력 2만명 육성…2030년까지 1만명 배치",
-      "url": "https://n.news.naver.com/mnews/article/003/0014361857"
+      "title": "김형년 두나무 부회장 사의…“과도한 규제에 네이버와 합병 완주 못해” [크립토360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002732293"
     },
     {
-      "title": "정의선 ‘포니’ 고향서 미래차 승부수…현대차 30년만 국내 새공장",
-      "url": "https://n.news.naver.com/mnews/article/025/0003569842"
+      "title": "남형기 LG이노텍 사업담당, 무역의 날 ‘산업포장’ 수상",
+      "url": "https://n.news.naver.com/mnews/article/016/0002732688"
+    },
+    {
+      "title": "AI발 현대 암호체계 붕괴 위협… AI 패권 경쟁하던 빅테크공동 대응 나선 이유는",
+      "url": "https://n.news.naver.com/mnews/article/366/0001209519"
+    },
+    {
+      "title": "성장 멈춘 오픈AI … 코스피 5200선 추락",
+      "url": "https://n.news.naver.com/mnews/article/009/0005773601"
+    },
+    {
+      "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+      "url": "https://n.news.naver.com/mnews/article/422/0000933079"
+    },
+    {
+      "title": "폭염·폭우 2년 연속 덮치면 보험사 버틸까…지급여력 최대 56%P ‘뚝’ [머니뭐니]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002732705"
+    },
+    {
+      "title": "고병원성 AI 11건·구제역 21건 발생…농식품부 차관, 충북 방역현장 점검",
+      "url": "https://n.news.naver.com/mnews/article/016/0002732778"
+    },
+    {
+      "title": "보안 공포에 널뛰는 가상자산…업비트·빗썸도 '위험 경보'",
+      "url": "https://n.news.naver.com/mnews/article/018/0006420305"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002441874"
+      "url": "https://n.news.naver.com/mnews/article/056/0012307110"
     },
     {
-      "title": "김형년 두나무 부회장 사의…네이버와 결합심사 앞두고 '결단'",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274912"
-    },
-    {
-      "title": "하나증권, 각자 대표 체제로…임추위, 정영균·박재현 추천",
-      "url": "https://n.news.naver.com/mnews/article/277/0005851736"
-    },
-    {
-      "title": "'평균 48.8세, 최연소는 84년생'…SK그룹 112명 신규임원 세대교체 면면보니",
-      "url": "https://n.news.naver.com/mnews/article/003/0014361779"
-    },
-    {
-      "title": "“대주주·일반주주 1주 가치 같다”…자본시장 대전환위 출범",
-      "url": "https://n.news.naver.com/mnews/article/009/0005772930"
-    },
-    {
-      "title": "지난해 소득 증가율 6년 만에 최저…자산 불평등 수준은 역대 최고",
-      "url": "https://n.news.naver.com/mnews/article/056/0012306241"
-    },
-    {
-      "title": "서울 아파트값 95주 만에 하락 전환…1년 9개월 만에 꺾였다",
-      "url": "https://n.news.naver.com/mnews/article/449/0000369511"
-    },
-    {
-      "title": "한때 12만달러였는데 지금은 5만달러…하루만에 11% 급락한 비트코인, 왜",
-      "url": "https://n.news.naver.com/mnews/article/009/0005773169"
+      "title": "OECD, 내년 한국 성장률 3.1%로 상향… 반도체 호황에 소비 회복까지",
+      "url": "https://n.news.naver.com/mnews/article/081/0003706208"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5348.86,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 5241.55,
+      "change": -276.72,
+      "change_pct": -5.01
     },
     "kosdaq": {
-      "value": 732.2,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 711.39,
+      "change": -44.74,
+      "change_pct": -5.92
     },
     "nasdaq": {
-      "value": 24748.11,
-      "change": 59.1,
-      "change_pct": 0.24
+      "value": 24773.02,
+      "change": 84.01,
+      "change_pct": 0.34
     },
     "usdkrw": {
-      "value": 1318.35,
-      "change": -9.13,
-      "change_pct": -0.69
+      "value": 1322.02,
+      "change": -3.56,
+      "change_pct": -0.27
     }
   },
   "gold": {
-    "price_usd": 3772.9,
-    "price_krw": 4974002,
-    "change": 93.4,
-    "change_pct": 2.54
+    "price_usd": 3666.1,
+    "price_krw": 4846657,
+    "change": -104.8,
+    "change_pct": -2.78
   },
-  "updated": "2026-12-04 05:55",
+  "updated": "2026-12-04 19:33",
   "error": null
 }
