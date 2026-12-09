@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "삼전·SK하닉, 장 초반 2%대 동반 하락…\"메모리값 정점 우려\"[핫스탁]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014369211"
+      "title": "\"가맹계약 철회권 도입 필요\"…법제처장에 건의",
+      "url": "https://n.news.naver.com/mnews/article/003/0014372694"
     },
     {
-      "title": "황상연 한미약품 대표, 취임 9개월 만에 자진 사퇴키로",
-      "url": "https://n.news.naver.com/mnews/article/469/0000970031"
+      "title": "한화오션, LNG선 10척 수주 '3.2조'…상선 단일 계약 '창사 최대'",
+      "url": "https://n.news.naver.com/mnews/article/421/0009334528"
     },
     {
-      "title": "사이버 공격 당한 LG엔솔, 전세계 공장 동시에 ‘OFF’",
-      "url": "https://n.news.naver.com/mnews/article/032/0003487580"
+      "title": "디지털 온누리 10% 특별할인…200만원어치 183만원에 산다",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690944"
     },
     {
-      "title": "2년 만에 대구 찾은 최태원…추경호 시장, SK에 투자 요청",
-      "url": "https://n.news.naver.com/mnews/article/025/0003570906"
+      "title": "[2보] 삼성전자, 미국 냉각업체 모덱서스 지분 100% 19조원에 인수",
+      "url": "https://n.news.naver.com/mnews/article/001/0016487810"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001540692"
+      "title": "S&P \"한국 내년 성장률 3.0%…한은과 수출·내수 회복세 시각차\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016488976"
     },
     {
-      "title": "KDI \"AI 투자에 수출 호황\"…소비·청년고용은 여전히 한파",
-      "url": "https://n.news.naver.com/mnews/article/079/0004217992"
+      "title": "무신사 \"올리브영이 뷰티 브랜드 입점 방해\" 주장…내용증명 발송",
+      "url": "https://n.news.naver.com/mnews/article/015/0005363700"
     },
     {
-      "title": "정의선 회장 \"전기차 생산세액공제 감사…고객 구매 부담 덜겠다\"",
-      "url": "https://n.news.naver.com/mnews/article/421/0009332960"
+      "title": "NC AI, 현대로템·HD현대중공업·대한항공과 맞손…육해공 통합 국방 AI 개발",
+      "url": "https://n.news.naver.com/mnews/article/016/0002734708"
     },
     {
-      "title": "[속보] 막을 방법은 있나…NHN페이코서도 해킹으로 고객 570만 정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/002/0002469484"
+      "title": "코오롱, 티슈진 '1000억' 유증 전액 참여…\"TG-C 3상서 가능성 확인\"",
+      "url": "https://n.news.naver.com/mnews/article/008/0005452893"
     },
     {
-      "title": "삼양식품, 美 슈퍼체인 크로거와 협업…'불닭 히트롤' 한정 판매",
-      "url": "https://n.news.naver.com/mnews/article/001/0016486872"
+      "title": "韓 기대수명 84세 '역대 최고' 기록…10년 새 2년 늘었다",
+      "url": "https://n.news.naver.com/mnews/article/660/0000123225"
     },
     {
-      "title": "결혼·출산 행복도 잠시, 이럴 수가!…30대 남녀 지갑 사정 보니",
-      "url": "https://n.news.naver.com/mnews/article/018/0006421993"
+      "title": "북악산 자락 정릉동 일대 재개발… 최고 7층 885가구 단지로 탈바꿈",
+      "url": "https://n.news.naver.com/mnews/article/366/0001210473"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5328.41,
-      "change": 104.47,
-      "change_pct": 2.0
+      "value": 5270.25,
+      "change": -58.16,
+      "change_pct": -1.09
     },
     "kosdaq": {
-      "value": 729.53,
-      "change": 22.26,
-      "change_pct": 3.15
+      "value": 726.05,
+      "change": -3.48,
+      "change_pct": -0.48
     },
     "nasdaq": {
-      "value": 23826.04,
-      "change": -360.74,
-      "change_pct": -1.49
+      "value": 24026.11,
+      "change": 200.07,
+      "change_pct": 0.84
     },
     "usdkrw": {
-      "value": 1321.09,
-      "change": 5.18,
-      "change_pct": 0.39
+      "value": 1318.28,
+      "change": 6.57,
+      "change_pct": 0.5
     }
   },
   "gold": {
-    "price_usd": 3809.2,
-    "price_krw": 5032295,
-    "change": 24.4,
-    "change_pct": 0.64
+    "price_usd": 3794.3,
+    "price_krw": 5001949,
+    "change": -2.8,
+    "change_pct": -0.07
   },
-  "updated": "2026-12-08 16:00",
+  "updated": "2026-12-09 14:23",
   "error": null
 }
