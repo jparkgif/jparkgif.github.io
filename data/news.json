@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "\"가맹계약 철회권 도입 필요\"…법제처장에 건의",
-      "url": "https://n.news.naver.com/mnews/article/003/0014372694"
+      "title": "서울 아파트값 2주 연속 하락…분당·과천도 약세 전환",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691497"
     },
     {
-      "title": "한화오션, LNG선 10척 수주 '3.2조'…상선 단일 계약 '창사 최대'",
-      "url": "https://n.news.naver.com/mnews/article/421/0009334528"
+      "title": "원전 공론화委, 시민 숙의토론회 개시…내주 권고안 발표",
+      "url": "https://n.news.naver.com/mnews/article/003/0014374800"
     },
     {
-      "title": "디지털 온누리 10% 특별할인…200만원어치 183만원에 산다",
-      "url": "https://n.news.naver.com/mnews/article/011/0004690944"
+      "title": "\"14억 아파트 주담대 1억 이상 줄어드나\"..내년부터 고가주택·고액 대출길 축소",
+      "url": "https://n.news.naver.com/mnews/article/014/0005617457"
     },
     {
-      "title": "[2보] 삼성전자, 미국 냉각업체 모덱서스 지분 100% 19조원에 인수",
-      "url": "https://n.news.naver.com/mnews/article/001/0016487810"
+      "title": "셧다운 87시간 만에…LG에너지솔루션, 글로벌 전 공장 재가동",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488138"
     },
     {
-      "title": "S&P \"한국 내년 성장률 3.0%…한은과 수출·내수 회복세 시각차\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016488976"
+      "title": "고려아연, 美민주당서 한미동맹 '모범사례'로 꼽힌 이유",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053437"
     },
     {
-      "title": "무신사 \"올리브영이 뷰티 브랜드 입점 방해\" 주장…내용증명 발송",
-      "url": "https://n.news.naver.com/mnews/article/015/0005363700"
+      "title": "“쿠팡·컬리 최저가 비교해 식단표까지 뚝딱”… 국내 상륙 메타 ‘뮤즈’ 써보니",
+      "url": "https://n.news.naver.com/mnews/article/005/0001890388"
     },
     {
-      "title": "NC AI, 현대로템·HD현대중공업·대한항공과 맞손…육해공 통합 국방 AI 개발",
-      "url": "https://n.news.naver.com/mnews/article/016/0002734708"
+      "title": "2075년 일할 나이 1명당 노인 1명꼴…노년부양비 OECD 최고",
+      "url": "https://n.news.naver.com/mnews/article/016/0002735380"
     },
     {
-      "title": "코오롱, 티슈진 '1000억' 유증 전액 참여…\"TG-C 3상서 가능성 확인\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005452893"
+      "title": "AI 호황이 부른 글로벌 긴축, 더 올린다는 Fed…채권시장은 경기 둔화 베팅",
+      "url": "https://n.news.naver.com/mnews/article/025/0003571514"
     },
     {
-      "title": "韓 기대수명 84세 '역대 최고' 기록…10년 새 2년 늘었다",
-      "url": "https://n.news.naver.com/mnews/article/660/0000123225"
+      "title": "구글 연구진 \"양자컴퓨터 연결하면 21초 만에 비트코인 암호 해독\"",
+      "url": "https://n.news.naver.com/mnews/article/421/0009337222"
     },
     {
-      "title": "북악산 자락 정릉동 일대 재개발… 최고 7층 885가구 단지로 탈바꿈",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210473"
+      "title": "LIG D&A, 베트남 방산전시회 'VIDEX' 참가…동남아 시장 공략",
+      "url": "https://n.news.naver.com/mnews/article/001/0016490786"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5270.25,
-      "change": -58.16,
-      "change_pct": -1.09
+      "value": 5351.09,
+      "change": 90.21,
+      "change_pct": 1.71
     },
     "kosdaq": {
-      "value": 726.05,
-      "change": -3.48,
-      "change_pct": -0.48
+      "value": 733.78,
+      "change": 9.15,
+      "change_pct": 1.26
     },
     "nasdaq": {
-      "value": 24026.11,
-      "change": 200.07,
-      "change_pct": 0.84
+      "value": 24063.38,
+      "change": 37.27,
+      "change_pct": 0.16
     },
     "usdkrw": {
-      "value": 1318.28,
-      "change": 6.57,
-      "change_pct": 0.5
+      "value": 1321.22,
+      "change": 3.96,
+      "change_pct": 0.3
     }
   },
   "gold": {
-    "price_usd": 3794.3,
-    "price_krw": 5001949,
-    "change": -2.8,
-    "change_pct": -0.07
+    "price_usd": 3793.0,
+    "price_krw": 5011387,
+    "change": -8.8,
+    "change_pct": -0.23
   },
-  "updated": "2026-12-09 14:23",
+  "updated": "2026-12-10 18:16",
   "error": null
 }
