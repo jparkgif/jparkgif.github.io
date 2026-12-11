@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "서울 아파트값 2주 연속 하락…분당·과천도 약세 전환",
-      "url": "https://n.news.naver.com/mnews/article/011/0004691497"
+      "title": "블랙록 \"韓 신흥국 증시, 외국인 자금유입 2가지 조건 이미 갖춰\"",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855344"
     },
     {
-      "title": "원전 공론화委, 시민 숙의토론회 개시…내주 권고안 발표",
-      "url": "https://n.news.naver.com/mnews/article/003/0014374800"
+      "title": "박주봉 인천상의 회장·함영주 하나금융 회장, 인천 기업 지원에 ‘맞손’",
+      "url": "https://n.news.naver.com/mnews/article/016/0002735615"
     },
     {
-      "title": "\"14억 아파트 주담대 1억 이상 줄어드나\"..내년부터 고가주택·고액 대출길 축소",
-      "url": "https://n.news.naver.com/mnews/article/014/0005617457"
+      "title": "코스피 5.4% 급락에 5,100선 붕괴...외국인 2.6조 매도",
+      "url": "https://n.news.naver.com/mnews/article/052/0002445513"
     },
     {
-      "title": "셧다운 87시간 만에…LG에너지솔루션, 글로벌 전 공장 재가동",
-      "url": "https://n.news.naver.com/mnews/article/032/0003488138"
+      "title": "이재용 장남 이지호 중위, UAE 아크부대 자원…8개월간 복무",
+      "url": "https://n.news.naver.com/mnews/article/277/0005854965"
     },
     {
-      "title": "고려아연, 美민주당서 한미동맹 '모범사례'로 꼽힌 이유",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053437"
+      "title": "DL그룹 회장 심야소집 논란에 박상신 DL이앤씨 대표 사과…\"무거운 책임 통감\"",
+      "url": "https://n.news.naver.com/mnews/article/448/0000656879"
     },
     {
-      "title": "“쿠팡·컬리 최저가 비교해 식단표까지 뚝딱”… 국내 상륙 메타 ‘뮤즈’ 써보니",
-      "url": "https://n.news.naver.com/mnews/article/005/0001890388"
+      "title": "'신생아 특별공급 당첨' 부부도 출산 시 한 번 더 특공 신청 가능",
+      "url": "https://n.news.naver.com/mnews/article/055/0001409905"
     },
     {
-      "title": "2075년 일할 나이 1명당 노인 1명꼴…노년부양비 OECD 최고",
-      "url": "https://n.news.naver.com/mnews/article/016/0002735380"
+      "title": "현대차그룹, 미래차 상생에 8.5조 쏜다",
+      "url": "https://n.news.naver.com/mnews/article/009/0005776771"
     },
     {
-      "title": "AI 호황이 부른 글로벌 긴축, 더 올린다는 Fed…채권시장은 경기 둔화 베팅",
-      "url": "https://n.news.naver.com/mnews/article/025/0003571514"
+      "title": "FOMC 여파에…원·달러, 1.3원 오른 1321.2원 마감",
+      "url": "https://n.news.naver.com/mnews/article/003/0014376100"
     },
     {
-      "title": "구글 연구진 \"양자컴퓨터 연결하면 21초 만에 비트코인 암호 해독\"",
-      "url": "https://n.news.naver.com/mnews/article/421/0009337222"
+      "title": "두산家 5세 박상수·박상우 나란히 상무 승진…\"성장동력 발굴 박차\"",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424139"
     },
     {
-      "title": "LIG D&A, 베트남 방산전시회 'VIDEX' 참가…동남아 시장 공략",
-      "url": "https://n.news.naver.com/mnews/article/001/0016490786"
+      "title": "서산시, 민선9기 일자리 청사진 마련…5대 핵심전략 제시",
+      "url": "https://n.news.naver.com/mnews/article/421/0009339417"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36
     },
     "kosdaq": {
-      "value": 733.78,
-      "change": 9.15,
-      "change_pct": 1.26
+      "value": 707.88,
+      "change": -25.9,
+      "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 24063.38,
-      "change": 37.27,
-      "change_pct": 0.16
+      "value": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03
     },
     "usdkrw": {
-      "value": 1321.22,
-      "change": 3.96,
-      "change_pct": 0.3
+      "value": 1324.58,
+      "change": 7.48,
+      "change_pct": 0.57
     }
   },
   "gold": {
-    "price_usd": 3793.0,
-    "price_krw": 5011387,
-    "change": -8.8,
-    "change_pct": -0.23
+    "price_usd": 3750.7,
+    "price_krw": 4968102,
+    "change": 4.9,
+    "change_pct": 0.13
   },
-  "updated": "2026-12-10 18:16",
+  "updated": "2026-12-11 19:48",
   "error": null
 }
