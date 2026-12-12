@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "블랙록 \"韓 신흥국 증시, 외국인 자금유입 2가지 조건 이미 갖춰\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855344"
+      "title": "“8조5000억 규모 상생협력”…현대차그룹, 협력사 미래차·AI 전환 가속화",
+      "url": "https://n.news.naver.com/mnews/article/009/0005776482"
     },
     {
-      "title": "박주봉 인천상의 회장·함영주 하나금융 회장, 인천 기업 지원에 ‘맞손’",
-      "url": "https://n.news.naver.com/mnews/article/016/0002735615"
+      "title": "DL이앤씨 노조 “안전감시단 보내 퇴사 유도, 바디캠 끊기면 징계까지”",
+      "url": "https://n.news.naver.com/mnews/article/009/0005776694"
     },
     {
-      "title": "코스피 5.4% 급락에 5,100선 붕괴...외국인 2.6조 매도",
-      "url": "https://n.news.naver.com/mnews/article/052/0002445513"
+      "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
+      "url": "https://n.news.naver.com/mnews/article/001/0016494482"
     },
     {
-      "title": "이재용 장남 이지호 중위, UAE 아크부대 자원…8개월간 복무",
-      "url": "https://n.news.naver.com/mnews/article/277/0005854965"
+      "title": "조원태, 한 달만에 한진칼 최대주주 탈환…호반과 0.36%p 차",
+      "url": "https://n.news.naver.com/mnews/article/011/0004692146"
     },
     {
-      "title": "DL그룹 회장 심야소집 논란에 박상신 DL이앤씨 대표 사과…\"무거운 책임 통감\"",
-      "url": "https://n.news.naver.com/mnews/article/448/0000656879"
+      "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
+      "url": "https://n.news.naver.com/mnews/article/055/0001410019"
     },
     {
-      "title": "'신생아 특별공급 당첨' 부부도 출산 시 한 번 더 특공 신청 가능",
-      "url": "https://n.news.naver.com/mnews/article/055/0001409905"
+      "title": "“31일 오후 4시전 연금 넣으면 수백만원 이득”…노후준비·절세 ‘한 번에’ [배짱 편한 은퇴]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005776837"
     },
     {
-      "title": "현대차그룹, 미래차 상생에 8.5조 쏜다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005776771"
+      "title": "이재용 장남 이지호, UAE 아크부대 파병 자원",
+      "url": "https://n.news.naver.com/mnews/article/082/0001411369"
     },
     {
-      "title": "FOMC 여파에…원·달러, 1.3원 오른 1321.2원 마감",
-      "url": "https://n.news.naver.com/mnews/article/003/0014376100"
+      "title": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑",
+      "url": "https://n.news.naver.com/mnews/article/215/0001275948"
     },
     {
-      "title": "두산家 5세 박상수·박상우 나란히 상무 승진…\"성장동력 발굴 박차\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424139"
+      "title": "둘째 낳으면 특공 한 번 더! 주택 소유 남녀 결혼 시 '무주택'",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424221"
     },
     {
-      "title": "서산시, 민선9기 일자리 청사진 마련…5대 핵심전략 제시",
-      "url": "https://n.news.naver.com/mnews/article/421/0009339417"
+      "title": "“한겨울에 웬 레인부츠?”…겨울비에 방수용품 ‘뜻밖의 특수’",
+      "url": "https://n.news.naver.com/mnews/hotissue/article/011/0004692134?type=series&cid=1089791"
     }
   ],
   "stocks": {
@@ -53,22 +53,22 @@
       "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 23334.34,
-      "change": -729.04,
-      "change_pct": -3.03
+      "value": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1324.58,
-      "change": 7.48,
-      "change_pct": 0.57
+      "value": 1323.7,
+      "change": -2.21,
+      "change_pct": -0.17
     }
   },
   "gold": {
-    "price_usd": 3750.7,
-    "price_krw": 4968102,
-    "change": 4.9,
-    "change_pct": 0.13
+    "price_usd": 3743.7,
+    "price_krw": 4955535,
+    "change": -2.1,
+    "change_pct": -0.06
   },
-  "updated": "2026-12-11 19:48",
+  "updated": "2026-12-12 19:54",
   "error": null
 }
