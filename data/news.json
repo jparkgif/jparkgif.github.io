@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "“8조5000억 규모 상생협력”…현대차그룹, 협력사 미래차·AI 전환 가속화",
-      "url": "https://n.news.naver.com/mnews/article/009/0005776482"
+      "title": "[단독] 삼성, 미래 먹거리로 NPU 낙점…韓 AI 반도체 밸류체인 탄력",
+      "url": "https://n.news.naver.com/mnews/article/011/0004692256"
     },
     {
-      "title": "DL이앤씨 노조 “안전감시단 보내 퇴사 유도, 바디캠 끊기면 징계까지”",
-      "url": "https://n.news.naver.com/mnews/article/009/0005776694"
+      "title": "삼성전자, CES 2027서 '비스포크 AI 냉장고' 신제품 공개…용량 더 커진다",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855552"
     },
     {
-      "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
-      "url": "https://n.news.naver.com/mnews/article/001/0016494482"
+      "title": "전국 주유소 기름값 30주 연속 하락…서울 휘발유 4주째 1,800원대",
+      "url": "https://n.news.naver.com/mnews/article/660/0000123450"
     },
     {
-      "title": "조원태, 한 달만에 한진칼 최대주주 탈환…호반과 0.36%p 차",
-      "url": "https://n.news.naver.com/mnews/article/011/0004692146"
+      "title": "현대엘리베이터, AI로 승강기 고장 위험 분석…현장 업무 혁신",
+      "url": "https://n.news.naver.com/mnews/article/421/0009342126"
     },
     {
-      "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
-      "url": "https://n.news.naver.com/mnews/article/055/0001410019"
+      "title": "AI 수익성 논란에 삼성전자·SK하이닉스 시가총액 비중 7개월 만에 최저",
+      "url": "https://n.news.naver.com/mnews/article/023/0004015016"
     },
     {
-      "title": "“31일 오후 4시전 연금 넣으면 수백만원 이득”…노후준비·절세 ‘한 번에’ [배짱 편한 은퇴]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005776837"
+      "title": "신규 LNG 열병합발전소 사업자 뽑는다... 내년 1월 공고",
+      "url": "https://n.news.naver.com/mnews/article/469/0000971075"
     },
     {
-      "title": "이재용 장남 이지호, UAE 아크부대 파병 자원",
-      "url": "https://n.news.naver.com/mnews/article/082/0001411369"
+      "title": "농협금융 차기 회장 숏리스트 3명 압축…이찬우 회장 연임 도전",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855597"
     },
     {
-      "title": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑",
-      "url": "https://n.news.naver.com/mnews/article/215/0001275948"
+      "title": "코인 맡긴 고객끼리 사고판다…FIU, KDAC 장외거래 중개 허용",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424510"
     },
     {
-      "title": "둘째 낳으면 특공 한 번 더! 주택 소유 남녀 결혼 시 '무주택'",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424221"
+      "title": "“금값이 무너졌는데, 지금 사도 될까?”…고점대비 42% 급락[머니뭐니]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002736248"
     },
     {
-      "title": "“한겨울에 웬 레인부츠?”…겨울비에 방수용품 ‘뜻밖의 특수’",
-      "url": "https://n.news.naver.com/mnews/hotissue/article/011/0004692134?type=series&cid=1089791"
+      "title": "프랜차이즈산업발전 기여 ‘BBQ 대통령상, 가마치·두찜 국무총리 표창’",
+      "url": "https://n.news.naver.com/mnews/article/005/0001890913"
     }
   ],
   "stocks": {
@@ -66,9 +66,9 @@
   "gold": {
     "price_usd": 3743.7,
     "price_krw": 4955535,
-    "change": -2.1,
-    "change_pct": -0.06
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-12 19:54",
+  "updated": "2026-12-13 18:00",
   "error": null
 }
