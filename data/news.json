@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "[단독] 삼성, 미래 먹거리로 NPU 낙점…韓 AI 반도체 밸류체인 탄력",
-      "url": "https://n.news.naver.com/mnews/article/011/0004692256"
+      "title": "경제6단체 \"65세 정년연장, 청년 취업 절벽 불러…입법 중단해야\"",
+      "url": "https://n.news.naver.com/mnews/article/031/0001083865"
     },
     {
-      "title": "삼성전자, CES 2027서 '비스포크 AI 냉장고' 신제품 공개…용량 더 커진다",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855552"
+      "title": "이소영 중기부 장관 “소상공인 위기 극복 넘어 기업가로 성장 지원”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211575"
     },
     {
-      "title": "전국 주유소 기름값 30주 연속 하락…서울 휘발유 4주째 1,800원대",
-      "url": "https://n.news.naver.com/mnews/article/660/0000123450"
+      "title": "우리銀 신용대출 한도 1억원→1000만원 축소",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777719"
     },
     {
-      "title": "현대엘리베이터, AI로 승강기 고장 위험 분석…현장 업무 혁신",
-      "url": "https://n.news.naver.com/mnews/article/421/0009342126"
+      "title": "방문객 45%·객단가 14% 높아···GS25 ‘신선강화형 매장’ 매출 1조원 돌파",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488793"
     },
     {
-      "title": "AI 수익성 논란에 삼성전자·SK하이닉스 시가총액 비중 7개월 만에 최저",
-      "url": "https://n.news.naver.com/mnews/article/023/0004015016"
+      "title": "신혼부부, 10년 만에 처음 늘었다···맞벌이 평균소득 1억원 육박",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488859"
     },
     {
-      "title": "신규 LNG 열병합발전소 사업자 뽑는다... 내년 1월 공고",
-      "url": "https://n.news.naver.com/mnews/article/469/0000971075"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549095"
     },
     {
-      "title": "농협금융 차기 회장 숏리스트 3명 압축…이찬우 회장 연임 도전",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855597"
+      "title": "LIG D&A, 방사청과 2524억원 규모 차세대 군용 무전기 양산 계약",
+      "url": "https://n.news.naver.com/mnews/article/421/0009343384"
     },
     {
-      "title": "코인 맡긴 고객끼리 사고판다…FIU, KDAC 장외거래 중개 허용",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424510"
+      "title": "대교, 소비자중심경영 사업자 9회 연속 지정",
+      "url": "https://n.news.naver.com/mnews/article/421/0009342830"
     },
     {
-      "title": "“금값이 무너졌는데, 지금 사도 될까?”…고점대비 42% 급락[머니뭐니]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002736248"
+      "title": "유가 6% 급락에 강달러 '주춤'…환율 1320원선 시험대[외환브리핑]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424705"
     },
     {
-      "title": "프랜차이즈산업발전 기여 ‘BBQ 대통령상, 가마치·두찜 국무총리 표창’",
-      "url": "https://n.news.naver.com/mnews/article/005/0001890913"
+      "title": "한미사이언스 고객정보 유출…의사면허번호·일부 고객 계좌번호도 유출 가능성",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777588"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.36
+      "value": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32
     },
     "kosdaq": {
-      "value": 707.88,
-      "change": -25.9,
-      "change_pct": -3.53
+      "value": 734.17,
+      "change": 26.29,
+      "change_pct": 3.71
     },
     "nasdaq": {
       "value": 23587.96,
@@ -58,17 +58,17 @@
       "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1323.7,
-      "change": -2.21,
-      "change_pct": -0.17
+      "value": 1326.36,
+      "change": 0.45,
+      "change_pct": 0.03
     }
   },
   "gold": {
-    "price_usd": 3743.7,
-    "price_krw": 4955535,
+    "price_usd": 3712.7,
+    "price_krw": 4924376,
     "change": 0.0,
     "change_pct": 0.0
   },
-  "updated": "2026-12-13 18:00",
+  "updated": "2026-12-14 18:24",
   "error": null
 }
