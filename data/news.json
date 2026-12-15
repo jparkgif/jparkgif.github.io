@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "경제6단체 \"65세 정년연장, 청년 취업 절벽 불러…입법 중단해야\"",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083865"
+      "title": "국세청, 호화생활 고액체납자 집중 추적…올해 3.2조 징수·확보",
+      "url": "https://n.news.naver.com/mnews/article/030/0003497062"
     },
     {
-      "title": "이소영 중기부 장관 “소상공인 위기 극복 넘어 기업가로 성장 지원”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211575"
+      "title": "변동형 주담대 금리 석달째 상승…코픽스 2023년 이후 가장 높다(종합)",
+      "url": "https://n.news.naver.com/mnews/article/421/0009346459"
     },
     {
-      "title": "우리銀 신용대출 한도 1억원→1000만원 축소",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777719"
+      "title": "중기부, 공정위에 '하도급업체 기술 유출' 세라젬 고발 요청",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549547"
     },
     {
-      "title": "방문객 45%·객단가 14% 높아···GS25 ‘신선강화형 매장’ 매출 1조원 돌파",
-      "url": "https://n.news.naver.com/mnews/article/032/0003488793"
+      "title": "서울 전기차 지난해 대비 41.9% 증가",
+      "url": "https://n.news.naver.com/mnews/article/079/0004220301"
     },
     {
-      "title": "신혼부부, 10년 만에 처음 늘었다···맞벌이 평균소득 1억원 육박",
-      "url": "https://n.news.naver.com/mnews/article/032/0003488859"
+      "title": "전남광주시, 호남반도체 조성안 의결에 \"환영…지원 만전\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014385324"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549095"
+      "title": "중기중앙회장 출마예정자 3인 \"김기문 회장, 중립 지켜야\"",
+      "url": "https://n.news.naver.com/mnews/article/047/0002539566"
     },
     {
-      "title": "LIG D&A, 방사청과 2524억원 규모 차세대 군용 무전기 양산 계약",
-      "url": "https://n.news.naver.com/mnews/article/421/0009343384"
+      "title": "이찬희 삼성 준감위원장, 박학규 사장과 첫 간담회… \"노사·준법경영 논의\"",
+      "url": "https://n.news.naver.com/mnews/article/029/0003064692"
     },
     {
-      "title": "대교, 소비자중심경영 사업자 9회 연속 지정",
-      "url": "https://n.news.naver.com/mnews/article/421/0009342830"
+      "title": "AI 투자 불안에 경기 침체 우려까지… 코스피 5000선 턱걸이[마켓뷰]",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211836"
     },
     {
-      "title": "유가 6% 급락에 강달러 '주춤'…환율 1320원선 시험대[외환브리핑]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424705"
+      "title": "용인 SK하이닉스 반도체클러스터 현장 정전...근로자 8명 구조",
+      "url": "https://n.news.naver.com/mnews/article/052/0002447232"
     },
     {
-      "title": "한미사이언스 고객정보 유출…의사면허번호·일부 고객 계좌번호도 유출 가능성",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777588"
+      "title": "'남편 생기면 못 하잖아요'…30대 여성, 혼자 나가 살더니",
+      "url": "https://n.news.naver.com/mnews/article/015/0005366014"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5131.24,
-      "change": 66.92,
-      "change_pct": 1.32
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 734.17,
-      "change": 26.29,
-      "change_pct": 3.71
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 23587.96,
-      "change": 253.62,
-      "change_pct": 1.09
+      "value": 23326.63,
+      "change": 17.88,
+      "change_pct": 0.08
     },
     "usdkrw": {
-      "value": 1326.36,
-      "change": 0.45,
-      "change_pct": 0.03
+      "value": 1340.2,
+      "change": 16.88,
+      "change_pct": 1.28
     }
   },
   "gold": {
-    "price_usd": 3712.7,
-    "price_krw": 4924376,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3717.7,
+    "price_krw": 4982461,
+    "change": 28.1,
+    "change_pct": 0.76
   },
-  "updated": "2026-12-14 18:24",
+  "updated": "2026-12-16 00:18",
   "error": null
 }
