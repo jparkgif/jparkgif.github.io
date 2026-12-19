@@ -1,51 +1,51 @@
 {
   "news": [
     {
-      "title": "'전월세 안심신탁' 첫 임대차계약 체결…\"보증금 보호·안정적 임대수익 동시에\"",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276569"
+      "title": "삼성전기, 엔비디아 ‘루빈’ 기판 내년 양산…샘플 투입식 개최",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427787"
     },
     {
-      "title": "우리은행·SC제일은행도 해킹 피해… 석달새 4대 시중은행 모두 뚫렸다",
-      "url": "https://n.news.naver.com/mnews/article/081/0003710085"
+      "title": "마이크론 매출 역대 최대…\"내년 HBM 완판\"",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367172"
     },
     {
-      "title": "올해 자사주 산 임원들 10명 중 7명 손실 봤다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005779463"
+      "title": "엔비디아·구글 '큰손'들이 다 그곳에…삼전닉스·TSMC 美 투자 이유",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457145"
     },
     {
-      "title": "201조원 미래기금 출범…주식에만 19조6000억원 투자한다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005779223"
+      "title": "외국인 매도 줄었다지만…미국 빼면 5,000억 더 팔았다",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276644"
     },
     {
-      "title": "\"비트코인 공포 극단적…양자컴보단 AI에 주목\"",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367007"
-    },
-    {
-      "title": "원전 더 지을까… 3개월 공론화에도 결론 못 내",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065008"
-    },
-    {
-      "title": "SK이노, 비톨서 9185억원 투자 유치…SK인천석유화학 공동경영[비즈360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002738570"
-    },
-    {
-      "title": "구매 수량 제한했지만…치이카와 해피밀 되팔이, 못 막았다",
-      "url": "https://n.news.naver.com/mnews/article/016/0002738600"
+      "title": "상상인플러스저축은행 해킹으로 개인정보 유출‥계좌번호·비밀번호 등 포함",
+      "url": "https://n.news.naver.com/mnews/article/214/0001543085"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276616"
+      "url": "https://n.news.naver.com/mnews/article/437/0000526221"
     },
     {
-      "title": "부동산서비스업 업체·매출·인력 모두 줄었다",
-      "url": "https://n.news.naver.com/mnews/article/088/0001046606"
+      "title": "美 텍사스 발전소 76억 달러 송금 확정…착공 전 총사업비 45% 납입",
+      "url": "https://n.news.naver.com/mnews/article/119/0003168095"
+    },
+    {
+      "title": "종근당, 공정거래 자율준수 평가 7회 연속 AA등급 획득",
+      "url": "https://n.news.naver.com/mnews/article/020/0003770858"
+    },
+    {
+      "title": "일반정부 부채 1,400조 넘었다…GDP 대비 비율 '역대 최고'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276675"
+    },
+    {
+      "title": "정부, 지방 이전 반발 한은에 \"공적 기관으로서 책임 있는 자세를\"",
+      "url": "https://n.news.naver.com/mnews/article/088/0001046674"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5153.66,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
       "value": 743.46,
@@ -53,22 +53,22 @@
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14
+      "value": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1335.48,
-      "change": -17.72,
-      "change_pct": -1.31
+      "value": 1338.8,
+      "change": -14.4,
+      "change_pct": -1.06
     }
   },
   "gold": {
-    "price_usd": 3711.5,
-    "price_krw": 4956634,
-    "change": 72.7,
-    "change_pct": 2.0
+    "price_usd": 3675.1,
+    "price_krw": 4920224,
+    "change": -59.5,
+    "change_pct": -1.59
   },
-  "updated": "2026-12-18 09:18",
+  "updated": "2026-12-19 09:11",
   "error": null
 }
