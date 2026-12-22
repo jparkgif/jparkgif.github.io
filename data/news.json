@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "한수원, 직원 정보 일부 유출... 원전 제어망은 문제 없어",
-      "url": "https://n.news.naver.com/mnews/article/469/0000972573"
+      "title": "한은 이전 추진 한달 전…재경부, 국회에 “신중한 검토 필요” 의견",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016596"
     },
     {
-      "title": "'네 마녀의 날'에도 오른 美증시…산타랠리 올까[뉴스새벽배송]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006428427"
+      "title": "병해충 방제부터 악취 저감제까지…농축산용 미생물 수출 2000만달러 돌파",
+      "url": "https://n.news.naver.com/mnews/article/277/0005859615"
     },
     {
-      "title": "14년 만에 캄코시티 2천132억 회수…저축은행 피해구제 길 열려",
-      "url": "https://n.news.naver.com/mnews/article/001/0016510182"
+      "title": "노태문 “TV·가전·모바일에 에이전틱 AI 확대”…스마트싱스 중심 연결 강화",
+      "url": "https://n.news.naver.com/mnews/article/030/0003499456"
     },
     {
-      "title": "정부, 육상풍력 300㎿ 규모 경쟁입찰…공공트랙 신설",
-      "url": "https://n.news.naver.com/mnews/article/003/0014395517"
+      "title": "정부, 내년 경제성장률 3.9% 전망…취업자 22만명 늘어난다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006429155"
     },
     {
-      "title": "“이달 9조 팔아치운 외국인 돌아올까”…코스피 산타랠리, 이번주 분수령",
-      "url": "https://n.news.naver.com/mnews/article/009/0005780447"
+      "title": "급전대출부터 코로나 빚 정리까지…내년 서민금융 31조 공급·207만명 혜택",
+      "url": "https://n.news.naver.com/mnews/article/018/0006429172"
     },
     {
-      "title": "“믿고 버틴 사람이 더 잃었네” 무려 535조 물린 비트코인 투자자들…월가마저 돌아섰다",
-      "url": "https://n.news.naver.com/mnews/article/011/0004694688"
+      "title": "김정관 “美 관세 15% 지켜질 것…알래스카 LNG 추가 약속 없어”",
+      "url": "https://n.news.naver.com/mnews/article/018/0006429140"
     },
     {
-      "title": "청담르엘·반포자이도 나온다…서울 미리내집 역대 최대 823가구 공급",
-      "url": "https://n.news.naver.com/mnews/article/421/0009355416"
+      "title": "서울 아파트 매매 한 달 새 26.7% 급감…전·월세 거래도 위축",
+      "url": "https://n.news.naver.com/mnews/article/666/0000137754"
     },
     {
-      "title": "11년 전 정의선의 승부수, 현대차가 여기까지 왔다",
-      "url": "https://n.news.naver.com/mnews/article/047/0002540177"
+      "title": "불법사금융 세무조사에 추징까지…공정위·금융당국·국세청 공조",
+      "url": "https://n.news.naver.com/mnews/article/014/0005622813"
     },
     {
-      "title": "‘빚더미’ 한전, 연료비 상한 2배로 높이나",
-      "url": "https://n.news.naver.com/mnews/article/011/0004694780"
+      "title": "정부, 반도체 '이후' 준비한다…전 산업 AI 대전환 시동",
+      "url": "https://n.news.naver.com/mnews/article/079/0004222717"
     },
     {
-      "title": "5m 넘는 덩치가 무색한 부드러움…'S클래스 SUV의 품격' 벤츠 GLS 450[시승기]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014395523"
+      "title": "밝기 140% 개선에 원가 절감까지…LGD, 97인치 OLED 공개",
+      "url": "https://n.news.naver.com/mnews/article/008/0005458614"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5150.48,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 5205.47,
+      "change": -84.87,
+      "change_pct": -1.6
     },
     "kosdaq": {
-      "value": 746.92,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 749.38,
+      "change": -9.81,
+      "change_pct": -1.29
     },
     "nasdaq": {
-      "value": 24888.18,
-      "change": 468.0,
-      "change_pct": 1.92
+      "value": 25017.28,
+      "change": 129.1,
+      "change_pct": 0.52
     },
     "usdkrw": {
-      "value": 1342.78,
-      "change": 3.98,
-      "change_pct": 0.3
+      "value": 1337.75,
+      "change": -4.65,
+      "change_pct": -0.35
     }
   },
   "gold": {
-    "price_usd": 3687.5,
-    "price_krw": 4951501,
-    "change": 9.6,
-    "change_pct": 0.26
+    "price_usd": 3633.4,
+    "price_krw": 4860580,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-21 09:16",
+  "updated": "2026-12-22 11:35",
   "error": null
 }
