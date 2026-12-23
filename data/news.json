@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "한은 이전 추진 한달 전…재경부, 국회에 “신중한 검토 필요” 의견",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016596"
+      "title": "LG이노텍, 무게 12g 우주용 카메라 모듈 성능 입증…지구 촬영 성공",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017064"
     },
     {
-      "title": "병해충 방제부터 악취 저감제까지…농축산용 미생물 수출 2000만달러 돌파",
-      "url": "https://n.news.naver.com/mnews/article/277/0005859615"
+      "title": "박민우 현대차그룹 사장 \"플레오스 커넥트 시작에 불과…혁신 속도 높일 것\"",
+      "url": "https://n.news.naver.com/mnews/article/015/0005368716"
     },
     {
-      "title": "노태문 “TV·가전·모바일에 에이전틱 AI 확대”…스마트싱스 중심 연결 강화",
-      "url": "https://n.news.naver.com/mnews/article/030/0003499456"
+      "title": "정부, 서민금융 지원에 한은 발권력 활용도 검토",
+      "url": "https://n.news.naver.com/mnews/article/052/0002450712"
     },
     {
-      "title": "정부, 내년 경제성장률 3.9% 전망…취업자 22만명 늘어난다",
-      "url": "https://n.news.naver.com/mnews/article/018/0006429155"
+      "title": "벽 전체를 하나의 화면처럼… LG디스플레이 97인치 대화면 패널",
+      "url": "https://n.news.naver.com/mnews/article/081/0003711459"
     },
     {
-      "title": "급전대출부터 코로나 빚 정리까지…내년 서민금융 31조 공급·207만명 혜택",
-      "url": "https://n.news.naver.com/mnews/article/018/0006429172"
+      "title": "이마트, 창립 33주년 기념행사 2탄…연말 먹거리 총출동",
+      "url": "https://n.news.naver.com/mnews/article/014/0005623511"
     },
     {
-      "title": "김정관 “美 관세 15% 지켜질 것…알래스카 LNG 추가 약속 없어”",
-      "url": "https://n.news.naver.com/mnews/article/018/0006429140"
+      "title": "호남반도체 연 6800억 절감… 석화·철강도 수천억 수혜 기대",
+      "url": "https://n.news.naver.com/mnews/article/008/0005459150"
     },
     {
-      "title": "서울 아파트 매매 한 달 새 26.7% 급감…전·월세 거래도 위축",
-      "url": "https://n.news.naver.com/mnews/article/666/0000137754"
+      "title": "삼성 노태문 \"AI, 필요한 순간 도움 주는 일상 속 동반자 돼야\"",
+      "url": "https://n.news.naver.com/mnews/article/421/0009358035"
     },
     {
-      "title": "불법사금융 세무조사에 추징까지…공정위·금융당국·국세청 공조",
-      "url": "https://n.news.naver.com/mnews/article/014/0005622813"
+      "title": "필리핀 관광객 300∼400명 전세기로 강원 겨울여행 나선다",
+      "url": "https://n.news.naver.com/mnews/article/001/0016513167"
     },
     {
-      "title": "정부, 반도체 '이후' 준비한다…전 산업 AI 대전환 시동",
-      "url": "https://n.news.naver.com/mnews/article/079/0004222717"
+      "title": "지투지바이오, 메타바이오메드 인수 무산…응모 202주 그쳐",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213479"
     },
     {
-      "title": "밝기 140% 개선에 원가 절감까지…LGD, 97인치 OLED 공개",
-      "url": "https://n.news.naver.com/mnews/article/008/0005458614"
+      "title": "“내년 21만8000가구 푼다”…119만가구 공급 시동, 집값·전셋값 잡을까",
+      "url": "https://n.news.naver.com/mnews/article/009/0005781229"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5205.47,
-      "change": -84.87,
-      "change_pct": -1.6
+      "value": 5292.01,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 749.38,
-      "change": -9.81,
-      "change_pct": -1.29
+      "value": 744.39,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25017.28,
-      "change": 129.1,
-      "change_pct": 0.52
+      "value": 24745.98,
+      "change": -271.3,
+      "change_pct": -1.08
     },
     "usdkrw": {
-      "value": 1337.75,
-      "change": -4.65,
-      "change_pct": -0.35
+      "value": 1334.59,
+      "change": 3.08,
+      "change_pct": 0.23
     }
   },
   "gold": {
-    "price_usd": 3633.4,
-    "price_krw": 4860580,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3621.3,
+    "price_krw": 4832950,
+    "change": -14.6,
+    "change_pct": -0.4
   },
-  "updated": "2026-12-22 11:35",
+  "updated": "2026-12-23 10:08",
   "error": null
 }
