@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "LG이노텍, 무게 12g 우주용 카메라 모듈 성능 입증…지구 촬영 성공",
-      "url": "https://n.news.naver.com/mnews/article/023/0004017064"
+      "title": "선물 못 산 '산타' 잡아라…반값 할인에 당일배송까지",
+      "url": "https://n.news.naver.com/mnews/article/031/0001086824"
     },
     {
-      "title": "박민우 현대차그룹 사장 \"플레오스 커넥트 시작에 불과…혁신 속도 높일 것\"",
-      "url": "https://n.news.naver.com/mnews/article/015/0005368716"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/056/0012319070"
     },
     {
-      "title": "정부, 서민금융 지원에 한은 발권력 활용도 검토",
-      "url": "https://n.news.naver.com/mnews/article/052/0002450712"
+      "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016516109"
     },
     {
-      "title": "벽 전체를 하나의 화면처럼… LG디스플레이 97인치 대화면 패널",
-      "url": "https://n.news.naver.com/mnews/article/081/0003711459"
+      "title": "서울 주택가서 대마 재배·흡연한 30대 남녀 구속송치",
+      "url": "https://n.news.naver.com/mnews/article/025/0003574905"
     },
     {
-      "title": "이마트, 창립 33주년 기념행사 2탄…연말 먹거리 총출동",
-      "url": "https://n.news.naver.com/mnews/article/014/0005623511"
+      "title": "철도작업 현장·관제 실시간 공유…탈선감지 자동 제동장치 도입",
+      "url": "https://n.news.naver.com/mnews/article/001/0016518159"
     },
     {
-      "title": "호남반도체 연 6800억 절감… 석화·철강도 수천억 수혜 기대",
-      "url": "https://n.news.naver.com/mnews/article/008/0005459150"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277306"
     },
     {
-      "title": "삼성 노태문 \"AI, 필요한 순간 도움 주는 일상 속 동반자 돼야\"",
-      "url": "https://n.news.naver.com/mnews/article/421/0009358035"
+      "title": "하나금융 포용·생산적금융 강화…AI 전환 조직 재편",
+      "url": "https://n.news.naver.com/mnews/article/001/0016517897"
     },
     {
-      "title": "필리핀 관광객 300∼400명 전세기로 강원 겨울여행 나선다",
-      "url": "https://n.news.naver.com/mnews/article/001/0016513167"
+      "title": "SK하이닉스, AI·반도체 펀드에 100억달러 출자…AI 생태계 확대 나선다",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017319"
     },
     {
-      "title": "지투지바이오, 메타바이오메드 인수 무산…응모 202주 그쳐",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213479"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277283"
     },
     {
-      "title": "“내년 21만8000가구 푼다”…119만가구 공급 시동, 집값·전셋값 잡을까",
-      "url": "https://n.news.naver.com/mnews/article/009/0005781229"
+      "title": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782078"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5292.01,
+      "value": 5248.91,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 744.39,
+      "value": 741.3,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24745.98,
-      "change": -271.3,
-      "change_pct": -1.08
+      "value": 25028.96,
+      "change": 282.98,
+      "change_pct": 1.14
     },
     "usdkrw": {
-      "value": 1334.59,
-      "change": 3.08,
-      "change_pct": 0.23
+      "value": 1336.46,
+      "change": 0.13,
+      "change_pct": 0.01
     }
   },
   "gold": {
-    "price_usd": 3621.3,
-    "price_krw": 4832950,
-    "change": -14.6,
-    "change_pct": -0.4
+    "price_usd": 3628.3,
+    "price_krw": 4849077,
+    "change": 21.0,
+    "change_pct": 0.58
   },
-  "updated": "2026-12-23 10:08",
+  "updated": "2026-12-24 10:14",
   "error": null
 }
