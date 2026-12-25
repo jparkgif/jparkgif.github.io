@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "선물 못 산 '산타' 잡아라…반값 할인에 당일배송까지",
-      "url": "https://n.news.naver.com/mnews/article/031/0001086824"
+      "title": "은행연합회 해킹에 대출모집인 5.9만명 개인정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253297"
+    },
+    {
+      "title": "범농협 16개 기관 올해 ‘지역사회공헌 인정기관’ 선정",
+      "url": "https://n.news.naver.com/mnews/article/662/0000111401"
+    },
+    {
+      "title": "한국은행 세종行, 입법부터 충돌…與 '이전법' vs 野 '방지법'",
+      "url": "https://n.news.naver.com/mnews/article/008/0005460164"
+    },
+    {
+      "title": "“협동조합 이전은 정치적 나눠먹기…민간 자율성 침해”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696439"
+    },
+    {
+      "title": "SK하이닉스 \"AI·반도체 펀드 13.4조 출자\"...AI산업 발전 동참",
+      "url": "https://n.news.naver.com/mnews/article/052/0002451344"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012319070"
+      "url": "https://n.news.naver.com/mnews/article/056/0012320214"
     },
     {
-      "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016516109"
+      "title": "이재근의 'One KB'…7개 총괄 중 6명 겸직·은행 부서 20개 줄여",
+      "url": "https://n.news.naver.com/mnews/article/293/0000095383"
     },
     {
-      "title": "서울 주택가서 대마 재배·흡연한 30대 남녀 구속송치",
-      "url": "https://n.news.naver.com/mnews/article/025/0003574905"
+      "title": "부동산이 만든 '금수저 격차'… 청년 순자산 58배 차이",
+      "url": "https://n.news.naver.com/mnews/article/469/0000973411"
     },
     {
-      "title": "철도작업 현장·관제 실시간 공유…탈선감지 자동 제동장치 도입",
-      "url": "https://n.news.naver.com/mnews/article/001/0016518159"
+      "title": "\"정치 논리 배치 아니다\"…국토부, 공공기관 이전 기준 해명",
+      "url": "https://n.news.naver.com/mnews/article/079/0004223867"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/215/0001277306"
-    },
-    {
-      "title": "하나금융 포용·생산적금융 강화…AI 전환 조직 재편",
-      "url": "https://n.news.naver.com/mnews/article/001/0016517897"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 100억달러 출자…AI 생태계 확대 나선다",
-      "url": "https://n.news.naver.com/mnews/article/023/0004017319"
-    },
-    {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/215/0001277283"
-    },
-    {
-      "title": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782078"
+      "title": "연말 배당 종목 줄었지만…삼성전자로 코스피 배당락 부담 커질까",
+      "url": "https://n.news.naver.com/mnews/article/028/0002838438"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5248.91,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 741.3,
+      "value": 740.53,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14
+      "value": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.46,
-      "change": 0.13,
-      "change_pct": 0.01
+      "value": 1332.99,
+      "change": -3.26,
+      "change_pct": -0.24
     }
   },
   "gold": {
-    "price_usd": 3628.3,
-    "price_krw": 4849077,
-    "change": 21.0,
-    "change_pct": 0.58
+    "price_usd": 3646.7,
+    "price_krw": 4861014,
+    "change": 28.1,
+    "change_pct": 0.78
   },
-  "updated": "2026-12-24 10:14",
+  "updated": "2026-12-25 10:09",
   "error": null
 }
