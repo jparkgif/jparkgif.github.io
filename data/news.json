@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "은행연합회 해킹에 대출모집인 5.9만명 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/138/0002253297"
+      "title": "자산 격차 58배… 부동산이 가른 청년의 삶",
+      "url": "https://n.news.naver.com/mnews/article/081/0003712266"
     },
     {
-      "title": "범농협 16개 기관 올해 ‘지역사회공헌 인정기관’ 선정",
-      "url": "https://n.news.naver.com/mnews/article/662/0000111401"
+      "title": "주소 몰라도, 화장품 취향 몰라도 OK…올리브영 연말 선물 주문액 44% 늘어",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782676"
     },
     {
-      "title": "한국은행 세종行, 입법부터 충돌…與 '이전법' vs 野 '방지법'",
-      "url": "https://n.news.naver.com/mnews/article/008/0005460164"
+      "title": "외국인 11.5조 '팔자'에 코스피 비중 37%...\"8개월래 최저치\"",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624731"
     },
     {
-      "title": "“협동조합 이전은 정치적 나눠먹기…민간 자율성 침해”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696439"
+      "title": "관세청 여행자 세관신고 웹 해킹에 86만명 개인정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/081/0003712393"
     },
     {
-      "title": "SK하이닉스 \"AI·반도체 펀드 13.4조 출자\"...AI산업 발전 동참",
-      "url": "https://n.news.naver.com/mnews/article/052/0002451344"
+      "title": "코스피 5000선 내려앉았는데…'큰손' 국민연금, 내년 국내 주식 투자 범위는",
+      "url": "https://n.news.naver.com/mnews/article/277/0005861006"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012320214"
+      "title": "고점서 60% 폭락한 비트코인…엇갈린 ‘상어와 고래’, 매도가 매도 부르나",
+      "url": "https://n.news.naver.com/mnews/article/025/0003575206"
     },
     {
-      "title": "이재근의 'One KB'…7개 총괄 중 6명 겸직·은행 부서 20개 줄여",
-      "url": "https://n.news.naver.com/mnews/article/293/0000095383"
+      "title": "\"남 챙길 여유 없어요\"...성탄절 '셀프 선물'이 대세",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277478"
     },
     {
-      "title": "부동산이 만든 '금수저 격차'… 청년 순자산 58배 차이",
-      "url": "https://n.news.naver.com/mnews/article/469/0000973411"
+      "title": "\"올해 5500도 못 맞혔는데\"…내년 코스피 9000 전망에 싸늘한 개미들",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277479"
     },
     {
-      "title": "\"정치 논리 배치 아니다\"…국토부, 공공기관 이전 기준 해명",
-      "url": "https://n.news.naver.com/mnews/article/079/0004223867"
+      "title": "엔비디아·샌디스크의 통 큰 베팅…美 자사주 매입 신기록 전망",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624606"
     },
     {
-      "title": "연말 배당 종목 줄었지만…삼성전자로 코스피 배당락 부담 커질까",
-      "url": "https://n.news.naver.com/mnews/article/028/0002838438"
+      "title": "사이버패키지보험 45% 급증…개인정보 의무보험은 뒷걸음",
+      "url": "https://n.news.naver.com/mnews/article/022/0004185936"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44
     },
     "kosdaq": {
-      "value": 740.53,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 737.23,
+      "change": -3.3,
+      "change_pct": -0.45
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1332.99,
-      "change": -3.26,
-      "change_pct": -0.24
+      "value": 1336.25,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4861014,
+    "price_krw": 4872902,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-25 10:09",
+  "updated": "2026-12-26 09:59",
   "error": null
 }
