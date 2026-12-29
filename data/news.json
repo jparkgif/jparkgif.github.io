@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "토스, 임직원 개인정보 유출… 외부업체 해킹 여파",
-      "url": "https://n.news.naver.com/mnews/article/014/0005625001"
+      "title": "LG전자 생활가전, 북미·유럽서 최고 평가 휩쓸어",
+      "url": "https://n.news.naver.com/mnews/article/082/0001413890"
     },
     {
-      "title": "세종행 맞서 조직적 대응 나선 한은…李대통령 “기득권 반발 극복해야”",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575405"
+      "title": "“주식, 이제 그냥 외국인만 따라갈까 봐요”…올해 개미와 손익 격차 77조 추정",
+      "url": "https://n.news.naver.com/mnews/article/009/0005783922"
     },
     {
-      "title": "SK하이닉스, 'HBM4E 8단' 세계 최초 양산…처리 속도 최고 수준·전력 효율 20%↑",
-      "url": "https://n.news.naver.com/mnews/article/437/0000527511"
+      "title": "전날 2% 하락 여파?...코스피, 미국 쿠바 공습에도 1%대 강세",
+      "url": "https://n.news.naver.com/mnews/article/023/0004018096"
     },
     {
-      "title": "이재용은 홍콩, 정의선은 미국…2027년 ‘새 먹거리’ 전쟁 신호탄",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575517"
+      "title": "5년간 공항개발에 16.4조원 투입…인천공항 제3터미널 확장 시기 검토",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862002"
     },
     {
-      "title": "산업부 '2027년 K-수출스타 500' 참여기업 모집",
-      "url": "https://n.news.naver.com/mnews/article/001/0016522267"
+      "title": "혼자 살아도 월 150만원…서울 소형 아파트 고액 월세 76% 늘어",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431942"
     },
     {
-      "title": "진에어, 인천~호찌민 노선 신규 취항…\"189석 항공기로 매일 운항\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014408911"
+      "title": "금감원 \"NH농협 회장 선임 절차 끝나면 추가 점검…봐주기 아냐\"",
+      "url": "https://n.news.naver.com/mnews/article/421/0009369804"
     },
     {
-      "title": "작년 벤처기업 매출 251조 ‘재계 3위’ 수준",
-      "url": "https://n.news.naver.com/mnews/article/029/0003066372"
+      "title": "中 반도체 규제·쿠바 공습에 뉴욕증시 ↓…AI 투자 불안 확산[월스트리트in]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431971"
     },
     {
-      "title": "금감원, 내년 1월 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214227"
+      "title": "한은 '보복성 이전' 의혹에 정부 \"수사 의뢰\" 예고… 노조는 \"국정조사\" 맞불",
+      "url": "https://n.news.naver.com/mnews/article/469/0000974037"
     },
     {
-      "title": "대구 제조업 경기전망 62…전분기보다 16p 하락, 기업들 ‘수비경영’ 집중",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742066"
+      "title": "中 CXMT, 美 군사기업 명단서 빠졌다…규제 다 풀렸나?",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431987"
     },
     {
-      "title": "김포공항 때문에 높이 못 올렸는데…강서·양천 재건축에 숨통 트이나",
-      "url": "https://n.news.naver.com/mnews/article/008/0005460614"
+      "title": "“나도 성과급 500%씩 쏴주고 싶지만”…기업 체감경기 2년 만에 최대 폭 하락",
+      "url": "https://n.news.naver.com/mnews/article/009/0005783891"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5181.84,
-      "change": -64.59,
-      "change_pct": -1.23
+      "value": 5215.62,
+      "change": 76.53,
+      "change_pct": 1.49
     },
     "kosdaq": {
-      "value": 738.83,
-      "change": 1.6,
-      "change_pct": 0.22
+      "value": 751.49,
+      "change": 13.79,
+      "change_pct": 1.87
     },
     "nasdaq": {
-      "value": 25187.15,
-      "change": 158.19,
-      "change_pct": 0.63
+      "value": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38
     },
     "usdkrw": {
-      "value": 1334.05,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1335.12,
+      "change": 1.87,
+      "change_pct": 0.14
     }
   },
   "gold": {
-    "price_usd": 3631.9,
-    "price_krw": 4845136,
-    "change": -14.8,
-    "change_pct": -0.41
+    "price_usd": 3620.5,
+    "price_krw": 4833801,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-28 09:46",
+  "updated": "2026-12-29 12:31",
   "error": null
 }
