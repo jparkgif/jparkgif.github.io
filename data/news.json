@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "LG전자 생활가전, 북미·유럽서 최고 평가 휩쓸어",
-      "url": "https://n.news.naver.com/mnews/article/082/0001413890"
+      "title": "\"새해에도 하~이마트로 가요”…이번엔 다이슨 ‘0원 구독’",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432591"
     },
     {
-      "title": "“주식, 이제 그냥 외국인만 따라갈까 봐요”…올해 개미와 손익 격차 77조 추정",
-      "url": "https://n.news.naver.com/mnews/article/009/0005783922"
+      "title": "은행 주담대 금리 4.96%…7개월 만에 하락",
+      "url": "https://n.news.naver.com/mnews/article/056/0012322064"
     },
     {
-      "title": "전날 2% 하락 여파?...코스피, 미국 쿠바 공습에도 1%대 강세",
-      "url": "https://n.news.naver.com/mnews/article/023/0004018096"
+      "title": "큐로셀 CAR-T '림카토', 급여 적용 후 첫 환자 투여",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862391"
     },
     {
-      "title": "5년간 공항개발에 16.4조원 투입…인천공항 제3터미널 확장 시기 검토",
-      "url": "https://n.news.naver.com/mnews/article/277/0005862002"
+      "title": "내수 부진·보호무역 이중고…정부, 내년 1분기 철강산업 기본계획 발표",
+      "url": "https://n.news.naver.com/mnews/article/014/0005626430"
     },
     {
-      "title": "혼자 살아도 월 150만원…서울 소형 아파트 고액 월세 76% 늘어",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431942"
+      "title": "연봉 5천 직장인, 연 최대 19만원 절세…소득세·식대 비과세 손질",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277847"
     },
     {
-      "title": "금감원 \"NH농협 회장 선임 절차 끝나면 추가 점검…봐주기 아냐\"",
-      "url": "https://n.news.naver.com/mnews/article/421/0009369804"
+      "title": "서울시, 주거중심형 민간도심복합개발 기준 마련…용적률 500% 적용",
+      "url": "https://n.news.naver.com/mnews/article/014/0005626433"
     },
     {
-      "title": "中 반도체 규제·쿠바 공습에 뉴욕증시 ↓…AI 투자 불안 확산[월스트리트in]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431971"
+      "title": "프랜차이즈 점주 5명만 뭉쳐도 본사에 협상 요구…본사 ‘시늉 협상’도 제재",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862021"
     },
     {
-      "title": "한은 '보복성 이전' 의혹에 정부 \"수사 의뢰\" 예고… 노조는 \"국정조사\" 맞불",
-      "url": "https://n.news.naver.com/mnews/article/469/0000974037"
+      "title": "농협손보 대표에 김철회 부사장 내정…영업·상호금융 전문가",
+      "url": "https://n.news.naver.com/mnews/article/003/0014414034"
     },
     {
-      "title": "中 CXMT, 美 군사기업 명단서 빠졌다…규제 다 풀렸나?",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431987"
+      "title": "삼성전자, CES서 2027년형 '오디세이 게이밍 모니터' 6종 공개",
+      "url": "https://n.news.naver.com/mnews/article/014/0005626404"
     },
     {
-      "title": "“나도 성과급 500%씩 쏴주고 싶지만”…기업 체감경기 2년 만에 최대 폭 하락",
-      "url": "https://n.news.naver.com/mnews/article/009/0005783891"
+      "title": "호반그룹, 올해 사회공헌·상생사업에 약 20억원 투입",
+      "url": "https://n.news.naver.com/mnews/article/119/0003171596"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5215.62,
-      "change": 76.53,
-      "change_pct": 1.49
+      "value": 5153.99,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 751.49,
-      "change": 13.79,
-      "change_pct": 1.87
+      "value": 767.83,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38
+      "value": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61
     },
     "usdkrw": {
-      "value": 1335.12,
-      "change": 1.87,
-      "change_pct": 0.14
+      "value": 1336.38,
+      "change": -0.76,
+      "change_pct": -0.06
     }
   },
   "gold": {
-    "price_usd": 3620.5,
-    "price_krw": 4833801,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3560.9,
+    "price_krw": 4758715,
+    "change": -42.2,
+    "change_pct": -1.17
   },
-  "updated": "2026-12-29 12:31",
+  "updated": "2026-12-30 10:48",
   "error": null
 }
